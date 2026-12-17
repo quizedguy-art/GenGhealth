@@ -232,9 +232,74 @@ footer {
     padding: 4rem 10%;
     border-top: 1px solid var(--glass-border);
     display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
     justify-content: space-between;
     align-items: center;
     color: var(--text-muted);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+/* Legal & Policy Pages */
+.legal-page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 9rem 1.5rem 5rem;
+}
+
+.legal-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3rem;
+}
+
+.legal-card h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.legal-meta {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+}
+
+.legal-card h2 {
+    font-size: 1.35rem;
+    color: var(--primary);
+    margin: 2rem 0 0.75rem;
+}
+
+.legal-card p,
+.legal-card li {
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+}
+
+.legal-card ul {
+    padding-left: 1.5rem;
+}
+
+.legal-card a {
+    color: var(--primary);
 }
 
 .social-links {
