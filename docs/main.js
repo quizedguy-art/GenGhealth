@@ -4,10 +4,10 @@
 const nav = document.querySelector('nav');
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-        nav.style.background = 'rgba(15, 23, 42, 0.95)';
+        nav.style.background = 'rgba(9, 43, 71, 0.96)';
         nav.style.boxShadow = '0 10px 50px rgba(0, 0, 0, 0.4)';
     } else {
-        nav.style.background = 'rgba(15, 23, 42, 0.8)';
+        nav.style.background = 'rgba(9, 43, 71, 0.82)';
         nav.style.boxShadow = 'none';
     }
 });
@@ -49,7 +49,7 @@ const revealObserver = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.feature-card, .step, h2, #rewards img').forEach(el => {
+document.querySelectorAll('.feature-card, .step, .pricing-card, h2').forEach(el => {
     el.style.opacity = '0';
     revealObserver.observe(el);
 });

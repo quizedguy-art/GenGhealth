@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GenGhealth v1.21 | Healthy Screen Habits, Real Rewards</title>
-    <meta name="description" content="GenGhealth helps you track your screen time and rewards you with digital gift cards for maintaining healthy digital habits.">
-    
+    <title>GenGhealth | Calm Digital Balance &amp; Screen Wellness</title>
+    <meta name="description" content="GenGhealth helps you track your screen time, set healthy daily focus limits, and build mindful smartphone habits.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    
+
     <!-- Styles -->
     <link rel="stylesheet" href="style.css">
-    
+
     <!-- Icons -->
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.395.0/dist/umd/lucide.min.js" defer></script>
 </head>
@@ -21,128 +21,190 @@
 
     <!-- Navigation -->
     <nav>
-        <a href="#" class="logo">GenG<span>health</span></a>
+        <a href="#" class="logo">
+            <img src="assets/app_logo.png" alt="GenGhealth Logo">
+            GenG<span>health</span>
+        </a>
         <ul class="nav-links">
             <li><a href="#features">Features</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
-            <li><a href="#rewards">Rewards</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
         <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta">Download App</a>
     </nav>
 
     <!-- Hero Section -->
     <header class="hero">
+        <svg class="hero-waves" viewBox="0 0 1440 700" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M-40 180 C 260 110, 520 250, 820 180 C 1120 110, 1280 230, 1480 170" stroke="rgba(125,211,252,0.10)" stroke-width="2.5"/>
+            <path d="M-40 360 C 280 290, 540 430, 840 360 C 1140 290, 1300 410, 1480 355" stroke="rgba(125,211,252,0.12)" stroke-width="3"/>
+            <path d="M-40 540 C 240 480, 520 600, 840 540 C 1140 480, 1300 580, 1480 530" stroke="rgba(125,211,252,0.08)" stroke-width="2.5"/>
+            <g transform="translate(260, 145) rotate(-10)">
+                <ellipse cx="0" cy="0" rx="10" ry="4.5" fill="#E07A5F" opacity="0.75"/>
+                <polygon points="9,0 16,-4.5 16,4.5" fill="#E07A5F" opacity="0.75"/>
+            </g>
+            <g transform="translate(760, 490) rotate(18) scale(0.85)">
+                <ellipse cx="0" cy="0" rx="10" ry="4.5" fill="#E07A5F" opacity="0.65"/>
+                <polygon points="9,0 16,-4.5 16,4.5" fill="#E07A5F" opacity="0.65"/>
+            </g>
+            <g transform="translate(1240, 125) rotate(165) scale(0.8)">
+                <ellipse cx="0" cy="0" rx="10" ry="4.5" fill="#F29E85" opacity="0.7"/>
+                <polygon points="9,0 16,-4.5 16,4.5" fill="#F29E85" opacity="0.7"/>
+            </g>
+        </svg>
+
         <div class="hero-content">
-            <h1>Healthy Screen Habits, <span style="color: var(--primary);">Real Rewards.</span></h1>
-            <p>Track your usage, set limits, and earn points for being mindful. Redeem your points for gift cards from your favorite brands.</p>
-            <div style="display: flex; gap: 1.5rem;">
-                <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta">Download Free App</a>
-                <a href="#how-it-works" class="btn-cta" style="background: var(--glass); color: var(--text); border: 1px solid var(--glass-border); box-shadow: none;">Learn More</a>
+            <div class="badge-pill">Digital Wellness &amp; Screen-Time Balance</div>
+            <h1>Calm digital balance, <span>healthier screen habits.</span></h1>
+            <p>Track your daily screen time, set mindful focus limits, and build lasting phone routines—without harsh app blockers.</p>
+            <div class="hero-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta">Get it on Google Play</a>
+                <a href="#plans" class="btn-secondary">View Wellness Plans</a>
             </div>
         </div>
+
         <div class="hero-visual">
-            <img src="assets/hero_app_mockup.png" alt="GenGhealth App Mockup">
+            <div class="balance-card">
+                <div class="card-top">
+                    <span class="card-label">Today's Balance</span>
+                    <span class="streak-pill">14 Day Streak</span>
+                </div>
+                <div class="ring-row">
+                    <svg width="104" height="104" viewBox="0 0 100 100">
+                        <defs>
+                            <linearGradient id="heroRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#22D3EE"/>
+                                <stop offset="100%" stop-color="#818CF8"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="10" fill="none"/>
+                        <circle cx="50" cy="50" r="40" stroke="url(#heroRing)" stroke-width="10" fill="none"
+                            stroke-dasharray="251.2" stroke-dashoffset="68" stroke-linecap="round" transform="rotate(-90 50 50)"/>
+                        <text x="50" y="56" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="800">73%</text>
+                    </svg>
+                    <div>
+                        <div class="metric-time">2h 15m</div>
+                        <div class="metric-goal">Daily Goal: 3h 00m</div>
+                        <div class="metric-status">45m under limit</div>
+                    </div>
+                </div>
+                <div class="progress-list">
+                    <div>
+                        <div class="progress-head"><span>Focus &amp; Study</span><span>1h 10m</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 68%; background: linear-gradient(90deg, #22D3EE, #38BDF8);"></div></div>
+                    </div>
+                    <div>
+                        <div class="progress-head"><span>Social &amp; Media</span><span>42m</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 42%; background: linear-gradient(90deg, #818CF8, #A855F7);"></div></div>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
     <!-- Features Section -->
     <section id="features" class="features">
-        <div class="feature-card" data-aos="fade-up">
+        <div class="feature-card">
             <i data-lucide="bar-chart-3"></i>
-            <h3>Usage Analytics</h3>
-            <p>Get detailed insights into your daily and weekly screen time across all your favorite applications.</p>
+            <h3>Screen-Time Analytics</h3>
+            <p>Get clear daily and weekly insights into how much time you spend across apps so you can spot patterns early.</p>
         </div>
-        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
-            <i data-lucide="star"></i>
-            <h3>Points Engine</h3>
-            <p>Earn points every hour you stay within your healthy usage limits. Consistency is the key to big rewards.</p>
+        <div class="feature-card">
+            <i data-lucide="target"></i>
+            <h3>Smart Focus Limits</h3>
+            <p>Set realistic daily screen-time goals and receive gentle wellness reminders before you cross your limit.</p>
         </div>
-        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
-            <i data-lucide="gift"></i>
-            <h3>Real Rewards</h3>
-            <p>Redeem your points for Amazon, Google Play, and other premium gift cards instantly through the app.</p>
+        <div class="feature-card">
+            <i data-lucide="flame"></i>
+            <h3>Streaks &amp; Milestones</h3>
+            <p>Stay motivated with daily focus streaks, achievement badges, and positive habit-building milestones.</p>
         </div>
-        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
-            <i data-lucide="users"></i>
-            <h3>Refer & Earn</h3>
-            <p>Invite friends and get 500 bonus points instantly when they sign up. The more you refer, the more you earn!</p>
+        <div class="feature-card">
+            <i data-lucide="shield-check"></i>
+            <h3>Privacy First</h3>
+            <p>Usage Access is used strictly to calculate your personal screen-time insights. Your data is never sold.</p>
         </div>
     </section>
 
     <!-- How It Works -->
     <section id="how-it-works" class="how-it-works">
         <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Three simple steps to build calmer, more intentional smartphone habits every day.</p>
         <div class="steps">
             <div class="step">
                 <div class="step-num">1</div>
-                <h3>Install App</h3>
-                <p>Download GenGhealth and grant usage permissions.</p>
+                <h3>Install GenGhealth</h3>
+                <p>Download the app on Android and enable Usage Access for accurate screen-time tracking.</p>
             </div>
             <div class="step">
                 <div class="step-num">2</div>
-                <h3>Track Habits</h3>
-                <p>Set your daily goals and monitor your screen time.</p>
+                <h3>Set Focus Goals</h3>
+                <p>Choose your daily screen-time target and customize gentle reminders for your routine.</p>
             </div>
             <div class="step">
                 <div class="step-num">3</div>
-                <h3>Collect Rewards</h3>
-                <p>Earn points for every goal met and redeem them!</p>
+                <h3>Build Daily Streaks</h3>
+                <p>Stay within your goals, track weekly progress, and unlock healthier sleep and focus.</p>
             </div>
         </div>
     </section>
 
-    <!-- Rewards Section -->
-    <section id="rewards" class="hero" style="background: rgba(16, 185, 129, 0.03); height: auto; padding: 10rem 10%;">
-        <div class="hero-visual">
-            <img src="assets/rewards_card_mockup.png" alt="Rewards Gift Cards">
-        </div>
-        <div class="hero-content">
-            <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Big Rewards for <span style="color: var(--primary);">Better Habits</span></h2>
-            <p>We've partnered with the world's leading brands to bring you rewards that matter. From gaming credits to shopping vouchers, your healthy habits pay off.</p>
-            <ul style="list-style: none; margin-top: 2rem; color: var(--text-muted);">
-                <li style="margin-bottom: 1rem;"><span style="color: var(--primary);">✓</span> Amazon Gift Cards</li>
-                <li style="margin-bottom: 1rem;"><span style="color: var(--primary);">✓</span> Google Play Credits</li>
-                <li style="margin-bottom: 1rem;"><span style="color: var(--primary);">✓</span> Appstore Vouchers</li>
-                <li style="margin-bottom: 1rem;"><span style="color: var(--primary);">✓</span> And many more...</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Referral Highlight Section -->
-    <section class="hero" style="background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.05), transparent); height: auto; padding: 10rem 10%;">
-        <div class="hero-content">
-            <div class="glass" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border-radius: 99px; margin-bottom: 2rem; border: 1px solid var(--primary); background: var(--glass);">
-                <span style="color: var(--primary); font-weight: 800;">NEW</span>
-                <span style="font-size: 0.875rem;">Referral Program is Live!</span>
-            </div>
-            <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Earn <span style="color: var(--primary);">500 Points</span> for Every Referral</h2>
-            <p>Sharing health has never been more rewarding. When you invite a friend to GenGhealth, we'll give **both of you** 500 points the moment they join. No limits, no catches.</p>
-            <div style="margin-top: 3rem;">
-                <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta">Start Inviting Now</a>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="feature-card" style="background: var(--glass); transform: rotate(3deg); border-color: var(--primary);">
-                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
-                    <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary); display: flex; align-items: center; justify-content: center;">
-                        <i data-lucide="check" style="color: var(--dark); margin: 0; font-size: 1.25rem;"></i>
-                    </div>
-                    <div>
-                        <div style="width: 100px; height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 4px;"></div>
-                        <div style="width: 60px; height: 8px; background: rgba(255,255,255,0.05); border-radius: 4px;"></div>
-                    </div>
+    <!-- Wellness Plans / Pricing -->
+    <section id="plans" class="section-pad">
+        <h2 class="section-title">Wellness Plans</h2>
+        <p class="section-subtitle">Start free and upgrade anytime for deeper habit analytics or institutional wellness programs.</p>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div>
+                    <div class="plan-name">Basic Wellness</div>
+                    <div class="plan-price">&#8377;0 <span>/ month</span></div>
+                    <p class="plan-desc">Essential screen-time tracking and daily focus goals for individuals.</p>
+                    <ul class="plan-list">
+                        <li>Daily screen-time dashboard</li>
+                        <li>Custom daily usage limits</li>
+                        <li>Focus streaks &amp; milestone badges</li>
+                    </ul>
                 </div>
-                <div style="font-weight: 800; color: var(--primary); font-size: 1.5rem;">+ 500 Pts</div>
-                <div style="font-size: 0.75rem; color: var(--text-muted);">Referral Bonus Received</div>
+                <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-secondary">Start Free</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <div>
+                    <div class="plan-name">GenGhealth Pro</div>
+                    <div class="plan-price">&#8377;99 <span>/ month</span></div>
+                    <p class="plan-desc">Advanced habit insights and personalized digital balance routines.</p>
+                    <ul class="plan-list">
+                        <li>Everything in Basic Wellness</li>
+                        <li>Detailed 30-day &amp; weekly trend reports</li>
+                        <li>Custom study &amp; bedtime focus schedules</li>
+                        <li>Priority email support</li>
+                    </ul>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta">Get Pro in App</a>
+            </div>
+
+            <div class="pricing-card">
+                <div>
+                    <div class="plan-name">Campus &amp; Teams</div>
+                    <div class="plan-price">&#8377;999 <span>/ month</span></div>
+                    <p class="plan-desc">Group digital-detox challenges for schools, colleges, and organizations.</p>
+                    <ul class="plan-list">
+                        <li>Group wellness challenges</li>
+                        <li>Cohort engagement summaries</li>
+                        <li>Dedicated onboarding support</li>
+                    </ul>
+                </div>
+                <a href="contact.html" class="btn-secondary">Contact Us</a>
             </div>
         </div>
     </section>
 
     <!-- Download Section -->
-    <section id="download" style="padding: 10rem 10%; text-align: center; background: radial-gradient(circle at center, var(--dark-light), var(--dark));">
-        <h2 class="section-title">Start Your Wellness Journey Today</h2>
-        <p style="color: var(--text-muted); font-size: 1.25rem; margin-bottom: 3rem; max-width: 600px; margin-inline: auto;">Join thousands of users who are taking back control of their screen time and building healthier digital habits.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta" style="font-size: 1.25rem; padding: 1rem 3rem;">Get it on Google Play</a>
+    <section id="download" class="section-pad" style="text-align: center; background: rgba(6, 28, 48, 0.45); border-top: 1px solid var(--glass-border);">
+        <h2 class="section-title">Start Your Digital Wellness Journey</h2>
+        <p class="section-subtitle" style="margin-bottom: 2.25rem;">Build calmer screen habits, sleep better, and stay focused on what matters most.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.quizedguy.genghealth" target="_blank" class="btn-cta" style="font-size: 1.1rem; padding: 0.95rem 2.5rem;">Download on Google Play</a>
     </section>
 
     <!-- Footer -->
@@ -155,16 +217,14 @@
             <a href="contact.html">Contact Us</a>
         </div>
         <div class="social-links">
-            <a href="#"><i data-lucide="twitter"></i></a>
-            <a href="#"><i data-lucide="instagram"></i></a>
-            <a href="#"><i data-lucide="github"></i></a>
+            <a href="contact.html" aria-label="Contact"><i data-lucide="mail"></i></a>
         </div>
     </footer>
 
     <!-- Scripts -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            lucide.createIcons();
+            if (window.lucide) lucide.createIcons();
         });
     </script>
     <script src="main.js"></script>
